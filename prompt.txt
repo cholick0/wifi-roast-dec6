@@ -1,0 +1,1 @@
+Write one English line, at most 180 characters, roasting my own Wi-Fi for betraying me with full bars, a green router light, and “Connected, no internet” at the worst moment; then make main.ts write that exact line to entry.txt in MAKEFUN_OUTPUT_DIR or /output without creating or removing the output directory.
